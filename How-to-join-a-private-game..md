@@ -3,6 +3,8 @@
 
 - A join code is the part of the private game URL that comes after the `?`. For example; the join code of `https://skribbl.io/?DKvrAPOEum` is `DKvrAPOEum`.
 
+- If you need help with the launcher; [Click here](https://github.com/TheLoveableBananaNoodle/BubbleBoiBot/wiki/GUI-Guide-for-v1.81)
+
 ### How to join a private game.
 
 1. Firstly, you will need to specify the join code in the bot's GUI launcher. You can find this in `Join settings`. Paste the code there with no spaces.
