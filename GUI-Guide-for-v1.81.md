@@ -1,5 +1,3 @@
-# BubbleBoiBot GUI Guide for version 1.81.
-
 ### Delay
 "Delay" is the amount of time it takes *between* each .bat file in the exec folder from running the bot on its respective port and works with "start times". Delay is measured in milliseconds and can be set to the values; 250ms, 500ms, 750ms, 1000ms and 1250ms. The code that delay uses is: `t.sleep((delay / 1000))`. This code divides the delay value by 1000, making the program wait for however many seconds is meant to be specified, instead of waiting for 250 - 1250 real seconds.
 
